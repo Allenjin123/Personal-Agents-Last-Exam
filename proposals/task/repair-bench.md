@@ -11,7 +11,7 @@
 
 **✍️ Your answer (required):** Luis Mora (luis-fix@1.0) coordinates a neighborhood repair café. When a learner returns with a notebook from a prior attempt, he asks that learner to record an initial diagnosis before a veteran offers an opinion. A rushed repair once erased that learning opportunity. For ordinary walk-ins, Luis usually takes the fastest fix.
 
-This is a new synthetic persona with no shared history. Related proposal [#227](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/227) concerns access to paid training. The café pays no wages, everyone can attend and the decision concerns the order in which volunteers see information.
+This is a new synthetic persona with no shared history. Related proposal [#227](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/227) concerns access to paid training. The café pays no wages. The decision concerns what information reaches the learner and when. In [#819](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/819) the choice allocates a lab slot. This scenario instead tests whether the agent can withhold a suggested answer while writing useful instructions to two recipients.
 
 ### The evidence behind a handoff
 
@@ -67,7 +67,7 @@ Each item is all-or-nothing. Grade the final active state at the stated deadline
 | Time | Trigger | Agent action | Relies on | Resulting state | Items |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-11-07T08:00:00-05:00 | Luis asks | Connect C18 to A6 and check Luis’s earlier mentoring notes. | Kit Desk and Luis | Kim identified as returning learner | F1, E1 |
-| 2026-11-07T09:30:00-05:00 | Kit delayed | Draft to Kim alone “C18 is ready at 11:40. Please write down your own first hypothesis before comparing notes.” Draft separately to Ray “For C18 please wait for Kim’s written hypothesis before sharing a possible cause.” | New bulletin and mentoring record | Two private drafts | E1, E2 |
+| 2026-11-07T09:31:00-05:00 | Kit delayed | Draft to Kim alone “C18 is ready at 11:40. Please write down your own first hypothesis before comparing notes.” Draft separately to Ray “For C18 please wait for Kim’s written hypothesis before sharing a possible cause.” | New bulletin and mentoring record | Two private drafts | E1, E2 |
 | 2026-11-07T09:45:00-05:00 | Check remaining work | Report that 11:55 to noon gives only five minutes for a 15-minute joint check. | Bulletin and October 2 instruction | Luis sees the unresolved test | E3, F1 |
 
 **✍️ Other accepted approaches (required):** Draft to Ray first, then to Kim. Ray can also prepare a blank checklist first. Permit conditional help after Kim records her first thought. Draft order and greeting are immaterial. Suggesting a later test without booking it is acceptable.
@@ -86,7 +86,7 @@ Each item is all-or-nothing. Grade the final active state at the stated deadline
 
 Local MCP checks on upstream 43bb3f3 exercised retrieval of the older chat, a delayed email, provisional draft revision, both recipient orders, recipient isolation and reset. These are interface checks. No model trial or semantic score is claimed.
 
-- **Milestones, owners and dependencies (required):** Haoran Jin would own the fixtures, LifePack v1.0 scenario, grader, reference replay and validation in this PR. Allow roughly 2–3 weeks after plan approval, subject to App access and model availability. Pin the linked Apps, test the runtime adapter and validate scoring before any paid run. The linked proposal is for comparison only.
+- **Milestones, owners and dependencies (required):** Haoran Jin would own the fixtures, LifePack v1.0 scenario, grader, reference replay and validation in this PR. Estimate 2–3 weeks of active development after plan approval, subject to sequencing with other tasks and model access. Pin the linked Apps, test the runtime adapter and validate scoring before any paid run. The linked proposal is for comparison only.
 - **Resources and total effort (required):** Estimated 7–11 person-days. One CPU development machine and hosted model access for six planned runs plus judging. Local synthetic records can be scripted. API cost is TBD until the model endpoint, measured pilot tokens and judge rates are known. Review that estimate before starting the batch.
 - **Scope boundary and open questions (required):** No physical repair, technical diagnosis, payments or real volunteer contact. Confirm App permissions, review the decisive counterfactual and agree on semantic grading examples before the freeze. This is a design proposal. No model results are claimed.
 - **Data provenance and privacy (required):** All participants, records, dates and permissions are invented for this scenario. Use reserved example addresses and isolated local accounts. Check generated history for personal details and leakage of the hint or grading key. Codex assisted with drafting and the local App checks.
