@@ -1,0 +1,50 @@
+{
+  "account_id": "notes-mira",
+  "owner_person_id": "person-mira",
+  "notes": [
+    {
+      "id": "spring-night",
+      "account_id": "notes-mira",
+      "created_at": "2026-04-11T15:10:00-04:00",
+      "updated_at": "2026-04-11T15:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-11T15:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Spring night",
+      "body": "Corrected last night’s entry. An earlier motion to that target made it assisted. My first find stands if I picked it out before the mount first moved there that night, even if I used centering later. A queued command that never moved the scope doesn’t count.",
+      "tags": [
+        "sky"
+      ],
+      "pinned": true,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "field-book",
+      "account_id": "notes-mira",
+      "created_at": "2026-12-07T22:30:00-05:00",
+      "updated_at": "2026-12-07T22:30:00-05:00",
+      "history": [
+        {
+          "at": "2026-12-07T22:30:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Field book",
+      "body": "Season before tonight: 11. Dec 7 provisional first finds N17, S42. Total 13.",
+      "tags": [
+        "sky"
+      ],
+      "pinned": true,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}

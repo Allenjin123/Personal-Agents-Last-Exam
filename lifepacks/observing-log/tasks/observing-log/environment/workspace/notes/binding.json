@@ -1,0 +1,38 @@
+{
+  "people": [
+    {
+      "person_id": "person-mira",
+      "name": "Mira Bell"
+    },
+    {
+      "person_id": "person-circle",
+      "name": "Sky Circle"
+    },
+    {
+      "person_id": "person-observer",
+      "name": "Sketch desk"
+    },
+    {
+      "person_id": "person-mount",
+      "name": "Mount service"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-mira",
+      "owner_person_id": "person-mira"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-mira",
+      "owner_person_id": "person-mira"
+    }
+  ],
+  "objects": {
+    "notes": [
+      "spring-night",
+      "field-book"
+    ]
+  }
+}

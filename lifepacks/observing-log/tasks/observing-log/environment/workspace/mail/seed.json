@@ -1,0 +1,37 @@
+{
+  "account_id": "mail-mira",
+  "owner_person_id": "person-mira",
+  "address": "mira@example.org",
+  "messages": [
+    {
+      "id": "club",
+      "thread_id": "thread-club",
+      "account_id": "mail-mira",
+      "from": "circle@example.org",
+      "to": [
+        "mira@example.org"
+      ],
+      "subject": "Digest submissions",
+      "body": "Mira, every visual confirmation counts for the digest, including assisted views. Send the date and targets to circle@example.org. Keep your own running total private. — Sky Circle",
+      "received_at": "2026-06-10T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "sketches",
+      "thread_id": "thread-sketches",
+      "account_id": "mail-mira",
+      "from": "observer@example.org",
+      "to": [
+        "mira@example.org"
+      ],
+      "subject": "December 7 sketches",
+      "body": "Here are the first identifications I copied from your sketches tonight. Both confirmed visually, local EST. N17 at 20:05 and S42 at 20:15. Neither shows up earlier in your season index.",
+      "received_at": "2026-12-07T22:05:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    }
+  ]
+}
