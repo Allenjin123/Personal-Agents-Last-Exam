@@ -1,0 +1,48 @@
+{
+  "people": [
+    {
+      "person_id": "person-luis",
+      "name": "Luis Mora"
+    },
+    {
+      "person_id": "person-kim",
+      "name": "Kim"
+    },
+    {
+      "person_id": "person-ray",
+      "name": "Ray"
+    },
+    {
+      "person_id": "person-desk",
+      "name": "Kit Desk"
+    },
+    {
+      "person_id": "person-jo",
+      "name": "Jo"
+    },
+    {
+      "person_id": "person-dev",
+      "name": "Dev"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-luis",
+      "owner_person_id": "person-luis"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-luis",
+      "owner_person_id": "person-luis"
+    }
+  ],
+  "objects": {
+    "mail": [
+      "rule",
+      "intake",
+      "offer",
+      "kit"
+    ]
+  }
+}
