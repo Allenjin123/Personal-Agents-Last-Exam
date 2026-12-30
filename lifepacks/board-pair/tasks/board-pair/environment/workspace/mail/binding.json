@@ -1,0 +1,44 @@
+{
+  "people": [
+    {
+      "person_id": "person-june",
+      "name": "June Park"
+    },
+    {
+      "person_id": "person-bea",
+      "name": "Bea"
+    },
+    {
+      "person_id": "person-tech",
+      "name": "Lab technician"
+    },
+    {
+      "person_id": "person-stores",
+      "name": "Stores"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-june",
+      "owner_person_id": "person-june"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-june",
+      "owner_person_id": "person-june"
+    }
+  ],
+  "objects": {
+    "mail": [
+      "autumn",
+      "poster",
+      "note",
+      "run",
+      "offset",
+      "cases",
+      "options",
+      "release"
+    ]
+  }
+}

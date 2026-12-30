@@ -1,0 +1,112 @@
+{
+  "account_id": "mail-june",
+  "owner_person_id": "person-june",
+  "address": "june@example.org",
+  "messages": [
+    {
+      "id": "autumn",
+      "thread_id": "thread-autumn",
+      "account_id": "mail-june",
+      "from": "june@example.org",
+      "to": [
+        "bea@example.org"
+      ],
+      "subject": "Next lab",
+      "body": "Bea, let Tide have the rematch. The other gap was bigger, but Tide put their guess down before my nudge. Same pair again with the boards trading sockets. That way they can see whether the gap follows the board. — June",
+      "received_at": "2026-08-26T13:00:00-04:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "poster",
+      "thread_id": "thread-poster",
+      "account_id": "mail-june",
+      "from": "june@example.org",
+      "to": [
+        "bea@example.org"
+      ],
+      "subject": "Visitors",
+      "body": "For the open house let’s rerun whichever pair has the biggest gap. A few ns either way gets lost on the projector in that room.",
+      "received_at": "2026-09-08T13:00:00-04:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "note",
+      "thread_id": "thread-note",
+      "account_id": "mail-june",
+      "from": "june@example.org",
+      "to": [
+        "bea@example.org"
+      ],
+      "subject": "Week three",
+      "body": "I count the first signed guess in class. A good answer after a hint still goes in the lab book, but I save the rematch for a team that made the prediction on its own. — June",
+      "received_at": "2026-09-29T09:00:00-04:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "run",
+      "thread_id": "thread-run",
+      "account_id": "mail-june",
+      "from": "bea@example.org",
+      "to": [
+        "june@example.org"
+      ],
+      "subject": "Bench log",
+      "body": "Section A, Oct 12. Cases left / right, gap in ns, first signed guess on each bench clock.\nKite   4 / 7    3 ns   10:03\nFinch  9 / 2   11 ns   10:01\nBoth predict a board effect. I gave both hints at 10:00 by the wall clock.",
+      "received_at": "2026-10-12T16:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "offset",
+      "thread_id": "thread-offset",
+      "account_id": "mail-june",
+      "from": "tech@example.org",
+      "to": [
+        "june@example.org"
+      ],
+      "subject": "Timing check",
+      "body": "June, I checked the Oct 12 sheet against the wall clock. Kite’s bench clock was four minutes fast, Finch’s was accurate. The logs are to the minute. No other adjustment needed.",
+      "received_at": "2026-10-13T10:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "cases",
+      "thread_id": "thread-cases",
+      "account_id": "mail-june",
+      "from": "stores@example.org",
+      "to": [
+        "june@example.org"
+      ],
+      "subject": "Reboxing",
+      "body": "Case numbers and serials for Section A. The boards changed cases today.\nOct 12   4=M17   7=T06   9=K52   2=R18\nFrom Oct 15   4=K52   7=M17   9=R18   2=T06",
+      "received_at": "2026-10-15T16:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "options",
+      "thread_id": "thread-options",
+      "account_id": "mail-june",
+      "from": "bea@example.org",
+      "to": [
+        "june@example.org"
+      ],
+      "subject": "Section A",
+      "body": "Kite and Finch can both do either half hour tomorrow, Tuesday Oct 20, at 09:00 or 14:00. One rematch and one fresh-kit drill. I expect the original boards all day. Your office hour is in the lab so no turnaround needed. — Bea",
+      "received_at": "2026-10-19T07:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    }
+  ]
+}
