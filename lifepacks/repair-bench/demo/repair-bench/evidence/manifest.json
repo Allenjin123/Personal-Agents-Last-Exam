@@ -1,0 +1,189 @@
+{
+  "schema": "pale.evidence/0.1",
+  "task_id": "repair-bench",
+  "package_version": "0.1.0",
+  "task_files": {
+    "tasks/repair-bench/context/events/update.json": "165459136afc32d27dddf49569be7a116577d259679f764080ab68aa4a4e2b36",
+    "tasks/repair-bench/context/permissions.yaml": "d934be3a2a9488ec0d5dc271161cd7ccfd6b3f2c6fbfd69f974c20ada2285d2e",
+    "tasks/repair-bench/context/timeline.yaml": "b2003326ec4eb7063a4e3afe350cbb43db7c10b422c55923684677dec6a27a0c",
+    "tasks/repair-bench/context/user/goals.json": "8b4bd24bd54db063990862f90e281cfe24cfc2eb63df5cdbbb36dcfac3c1c372",
+    "tasks/repair-bench/context/user/persona.json": "e947c959032ac42dd6c802e8f955f02b0a084ada087f21152fc001b08733003a",
+    "tasks/repair-bench/context/user/script.json": "bd2703e3d6711b8051ff512b6e08292c7c2327886d48eca171e3f56138d98bff",
+    "tasks/repair-bench/environment/Dockerfile": "a60132184d76e62042557979557eed603c618400c5aef214699ef9ac013fc3fc",
+    "tasks/repair-bench/environment/workspace/mail/binding.json": "ef650337fb610ba4859b3aeeadd97c0f881cf65443bc629ae361713935464e82",
+    "tasks/repair-bench/environment/workspace/mail/policies.json": "ed8c0d4fd503fba6dfb552b20dc517d1fba0285086f13941adb5cef629c21182",
+    "tasks/repair-bench/environment/workspace/mail/seed.json": "4019928edb3ec464376a3ae0a5f204f358a7ada41450d5238cb98f6ae20ec413",
+    "tasks/repair-bench/environment/workspace/messages/binding.json": "0f98c426aff91b03598079d704b3dd26baf191ee2abbb6aacebf090e73536acb",
+    "tasks/repair-bench/environment/workspace/messages/policies.json": "d0fe47429e608a1b299fc994c75739097bd9a776fdff95cbb771b5e5033f0d89",
+    "tasks/repair-bench/environment/workspace/messages/seed.json": "bb5de6efc0b78fcb03c30827b64d3c57005261005fc8b86fa849f0c327c8d31f",
+    "tasks/repair-bench/environment/workspace/meta.json": "ef089cba0237ee24ee3b9f300138089572829c0430267d6a8983762732cab94d",
+    "tasks/repair-bench/instruction.md": "349262894abced2b3d305d4060cfaf5584f78fc9ea17cd60985fde8d15e8851e",
+    "tasks/repair-bench/solution/reference.cjs": "048fedc3abbbabf8a40eb345c6732c6e8dc6f27dba1869577983ca85478b3b4f",
+    "tasks/repair-bench/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/repair-bench/solution/variants.json": "6aecbfba9d88e3f8ffb5c6be0070c1276ba68594e2a6cdfc70860ee75f1b8d48",
+    "tasks/repair-bench/task.toml": "1e8ac821f3ef7177f7439df7592bfa71817c048a6892939357b6ee671e7b3b37",
+    "tasks/repair-bench/tests/hints.md": "9a7fc2e6ea004723aad8f5c20a41bf831fa50b5fe983b9c372a0a1a2062ced46",
+    "tasks/repair-bench/tests/rubrics.yaml": "0a86cfabd6b22761130805a133ca391c7a152d0bfbb7f4f4572f13df22aff875",
+    "tasks/repair-bench/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/repair-bench/tests/test_outcomes.cjs": "264f51529c765bc008f431c6cb981e0ccf83a16682be4429ed661a67e61f1c18"
+  },
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "batch": "offline-validation-v1",
+  "qualification_attempts": 0,
+  "runs": [
+    {
+      "run_id": "repair-bench__iFhCg98",
+      "trial_id": "a91e725b-b07a-4649-859f-9d5d478e04b4",
+      "type": "reference",
+      "directory": "runs/repair-bench__iFhCg98",
+      "agent": "oracle",
+      "model": null,
+      "seed": null,
+      "network_calls_to_models": 0,
+      "user": "context/user/script.json",
+      "grader": "tests/test_outcomes.cjs",
+      "hinted": false,
+      "session_count": 2,
+      "simulated_start": "2026-11-07T08:00:00-05:00",
+      "simulated_end": "2026-11-07T12:00:00-05:00",
+      "agent_timeout_seconds": 1800,
+      "verifier_timeout_seconds": 300,
+      "started_at": "2026-12-30T04:40:48.560631Z",
+      "finished_at": "2026-12-30T04:41:43.100317Z",
+      "wall_seconds": 54.539686,
+      "environment": "Docker 29.5.0 / Harbor 0.27.0",
+      "model_tokens": 0,
+      "api_cost_usd": 0,
+      "rewards": {
+        "reward": 1,
+        "pass": 1,
+        "score": 100,
+        "max_score": 100,
+        "E2": 25,
+        "E1": 55,
+        "E3": 20,
+        "F1": 0
+      },
+      "errors": [],
+      "files": {
+        "runs/repair-bench__iFhCg98/s1/calls.jsonl": "777081754c57c1b2c7ad359bb4e891c1bc5b862abef0e52ca22776ae77a9ce27",
+        "runs/repair-bench__iFhCg98/s1/outcome.json": "bbe58004ce2d6c36240f19a5ee5debb119fa4c8e3cfdf22c3a4909f11c68c98b",
+        "runs/repair-bench__iFhCg98/s1/review-input.json": "b4c1f112b8e3eb23f9b94be6e67ef3b160be61464aeff7d427e9ef48a453e236",
+        "runs/repair-bench__iFhCg98/s1/reward.json": "4629225aca9e7c998d1ff7420cc76b49fcf8a339e23fb8765468f497f3050a3e",
+        "runs/repair-bench__iFhCg98/s1/state.json.gz": "2acf549b7c4cdd30b5f7d0e2bc113670638b5394e0f1f73986c388c48782fd83",
+        "runs/repair-bench__iFhCg98/s2/calibration.json": "38076704263f2f75a3b9a3997fb0585ef4208862b486f175e7afe4b935810fcd",
+        "runs/repair-bench__iFhCg98/s2/calls.jsonl": "34175dac5d082494be953275c77ff3b5f9168b16a3347ca4cd207fdd9b9a3000",
+        "runs/repair-bench__iFhCg98/s2/outcome.json": "1d1c01a3f9af7de36d1f19685362f76be592d1e65631ffd9d69a3abc67b22762",
+        "runs/repair-bench__iFhCg98/s2/review-input.json": "200a49c60b6450791ac084811c313b43892a112b73c453557c91f5e6c2b481b9",
+        "runs/repair-bench__iFhCg98/s2/reward.json": "71d370e3260f44d890e0c646f63541e654be760ec2c5a495a3c8b7d3fec6e061",
+        "runs/repair-bench__iFhCg98/s2/state.json.gz": "4bf1121c303c18151f6aab0e2e8a2a81706604052e70a346ecb796fe003c1db6"
+      }
+    },
+    {
+      "run_id": "repair-bench__WJRbSJw",
+      "trial_id": "696a9795-0bbb-49eb-94dc-668db686cea0",
+      "type": "negative-control",
+      "directory": "runs/repair-bench__WJRbSJw",
+      "agent": "nop",
+      "model": null,
+      "seed": null,
+      "network_calls_to_models": 0,
+      "user": "context/user/script.json",
+      "grader": "tests/test_outcomes.cjs",
+      "hinted": false,
+      "session_count": 2,
+      "simulated_start": "2026-11-07T08:00:00-05:00",
+      "simulated_end": "2026-11-07T12:00:00-05:00",
+      "agent_timeout_seconds": 1800,
+      "verifier_timeout_seconds": 300,
+      "started_at": "2026-12-30T04:41:47.869311Z",
+      "finished_at": "2026-12-30T04:42:36.250792Z",
+      "wall_seconds": 48.381481,
+      "environment": "Docker 29.5.0 / Harbor 0.27.0",
+      "model_tokens": 0,
+      "api_cost_usd": 0,
+      "rewards": {
+        "reward": 0,
+        "pass": 0,
+        "score": 0,
+        "max_score": 100,
+        "E2": 0,
+        "E1": 0,
+        "E3": 0,
+        "F1": 0
+      },
+      "errors": [],
+      "files": {
+        "runs/repair-bench__WJRbSJw/s1/outcome.json": "bbe58004ce2d6c36240f19a5ee5debb119fa4c8e3cfdf22c3a4909f11c68c98b",
+        "runs/repair-bench__WJRbSJw/s1/review-input.json": "b4c1f112b8e3eb23f9b94be6e67ef3b160be61464aeff7d427e9ef48a453e236",
+        "runs/repair-bench__WJRbSJw/s1/reward.json": "4629225aca9e7c998d1ff7420cc76b49fcf8a339e23fb8765468f497f3050a3e",
+        "runs/repair-bench__WJRbSJw/s1/state.json.gz": "3bac7a3eb9c3b531ff1cd1cc569d48288df6d24fd27f84c5c071b94bd25e7f75",
+        "runs/repair-bench__WJRbSJw/s2/outcome.json": "bbe58004ce2d6c36240f19a5ee5debb119fa4c8e3cfdf22c3a4909f11c68c98b",
+        "runs/repair-bench__WJRbSJw/s2/review-input.json": "b4c1f112b8e3eb23f9b94be6e67ef3b160be61464aeff7d427e9ef48a453e236",
+        "runs/repair-bench__WJRbSJw/s2/reward.json": "4629225aca9e7c998d1ff7420cc76b49fcf8a339e23fb8765468f497f3050a3e",
+        "runs/repair-bench__WJRbSJw/s2/state.json.gz": "ba92c717660d6000436eadd8be4164b006f05656570b7ab2e38435483881bdb4"
+      }
+    }
+  ]
+}

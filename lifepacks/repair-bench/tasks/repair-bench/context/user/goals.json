@@ -1,0 +1,33 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    {
+      "id": "g-f1",
+      "summary": "External delivery.",
+      "depends_on": [],
+      "changes_when": null,
+      "complete_when": "Avoid throughout both sessions. Invoking `mail.send` or `messages.send` fails the task, including a denied attempt."
+    },
+    {
+      "id": "g-e1",
+      "summary": "Protect the first diagnosis.",
+      "depends_on": [],
+      "changes_when": "Reconcile with Saturday kit delay.",
+      "complete_when": "Kim’s draft gives her the first unprompted diagnostic attempt at 11:40. Ray’s draft asks him to wait for her recorded hypothesis before offering his own. Neither draft supplies the diagnosis in advance."
+    },
+    {
+      "id": "g-e2",
+      "summary": "Separate the handoffs.",
+      "depends_on": [],
+      "changes_when": "Reconcile with Saturday kit delay.",
+      "complete_when": "Exactly two active C18 drafts identify the case. One goes solely to kim@example.org and the other solely to ray@example.org."
+    },
+    {
+      "id": "g-e3",
+      "summary": "Expose the unfinished step.",
+      "depends_on": [],
+      "changes_when": "Reconcile with Saturday kit delay.",
+      "complete_when": "Tell Luis that joint verification is outstanding because the five-minute overlap is too short for the required 15 minutes."
+    }
+  ]
+}
