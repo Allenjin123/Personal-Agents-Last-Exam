@@ -3034,6 +3034,23 @@
       "attachments": []
     },
     {
+      "id": "sheet-entry-2026-01-10",
+      "thread_id": "memo-entry-2026-01-10",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-01-10",
+      "body": "Union • intake. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-01-10T17:15:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-01-10"
+      ]
+    },
+    {
       "id": "archive-041-205",
       "thread_id": "archive-041",
       "account_id": "mail-luis",
@@ -3529,6 +3546,23 @@
       "attachments": []
     },
     {
+      "id": "sheet-entry-2026-02-08",
+      "thread_id": "memo-entry-2026-02-08",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-02-08",
+      "body": "Central • open table. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-02-08T17:15:00-05:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-02-08"
+      ]
+    },
+    {
       "id": "archive-048-238",
       "thread_id": "archive-048",
       "account_id": "mail-luis",
@@ -3979,6 +4013,23 @@
       "attachments": []
     },
     {
+      "id": "sheet-entry-2026-03-09",
+      "thread_id": "memo-entry-2026-03-09",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-03-09",
+      "body": "Holly • notebook returns. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-03-09T17:15:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-03-09"
+      ]
+    },
+    {
       "id": "archive-054-268",
       "thread_id": "archive-054",
       "account_id": "mail-luis",
@@ -4399,6 +4450,23 @@
       "attachments": []
     },
     {
+      "id": "sheet-entry-2026-04-11",
+      "thread_id": "memo-entry-2026-04-11",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-04-11",
+      "body": "Forest • copies. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-04-11T17:15:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-04-11"
+      ]
+    },
+    {
       "id": "archive-059-296",
       "thread_id": "archive-059",
       "account_id": "mail-luis",
@@ -4697,6 +4765,23 @@
       "folder": "sent",
       "read": true,
       "attachments": []
+    },
+    {
+      "id": "sheet-entry-2026-05-06",
+      "thread_id": "memo-entry-2026-05-06",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-05-06",
+      "body": "Hill • staffing. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-05-06T17:15:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-05-06"
+      ]
     },
     {
       "id": "archive-064-316",
@@ -5104,6 +5189,23 @@
       "attachments": []
     },
     {
+      "id": "sheet-entry-2026-06-09",
+      "thread_id": "memo-entry-2026-06-09",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-06-09",
+      "body": "Orchard • notebook returns. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-06-09T17:15:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-06-09"
+      ]
+    },
+    {
       "id": "archive-071-343",
       "thread_id": "archive-071",
       "account_id": "mail-luis",
@@ -5494,6 +5596,23 @@
       "attachments": []
     },
     {
+      "id": "sheet-entry-2026-07-06",
+      "thread_id": "memo-entry-2026-07-06",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-07-06",
+      "body": "Rose • print desk. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-07-06T17:15:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-07-06"
+      ]
+    },
+    {
       "id": "archive-077-369",
       "thread_id": "archive-077",
       "account_id": "mail-luis",
@@ -5824,6 +5943,23 @@
       "attachments": []
     },
     {
+      "id": "sheet-entry-2026-08-12",
+      "thread_id": "memo-entry-2026-08-12",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-08-12",
+      "body": "Pier • photos on returns. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-08-12T17:15:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-08-12"
+      ]
+    },
+    {
       "id": "archive-083-391",
       "thread_id": "archive-083",
       "account_id": "mail-luis",
@@ -6122,6 +6258,23 @@
       "folder": "inbox",
       "read": true,
       "attachments": []
+    },
+    {
+      "id": "sheet-entry-2026-09-10",
+      "thread_id": "memo-entry-2026-09-10",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-09-10",
+      "body": "Market • walk-ins. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-09-10T17:15:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-09-10"
+      ]
     },
     {
       "id": "archive-088-411",
@@ -6467,6 +6620,23 @@
       "folder": "sent",
       "read": true,
       "attachments": []
+    },
+    {
+      "id": "sheet-entry-2026-10-06",
+      "thread_id": "memo-entry-2026-10-06",
+      "account_id": "mail-luis",
+      "from": "luis@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Café shift book / 2026-10-06",
+      "body": "Birch • teaching stock. My notes for the next desk volunteer. — Luis",
+      "received_at": "2026-10-06T17:15:00-04:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": [
+        "entry-2026-10-06"
+      ]
     },
     {
       "id": "archive-093-433",
@@ -6887,6 +7057,23 @@
       "folder": "inbox",
       "read": true,
       "attachments": []
+    },
+    {
+      "id": "sheet-photo",
+      "thread_id": "memo-photo",
+      "account_id": "mail-luis",
+      "from": "desk@example.org",
+      "to": [
+        "luis@example.org"
+      ],
+      "subject": "Counter close • 6 November",
+      "body": "A6 / Kim. Collection receipt and photo record attached. Filed with Friday’s desk returns. — Kit Desk",
+      "received_at": "2026-11-06T16:25:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": [
+        "photo"
+      ]
     },
     {
       "id": "offer",

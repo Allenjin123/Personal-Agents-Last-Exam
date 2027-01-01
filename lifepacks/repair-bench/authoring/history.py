@@ -29,6 +29,16 @@ owner = mail["owner_person_id"]
 for rows in (mail["messages"], other[field]):
     rows[:] = [r for r in rows if not r["id"].startswith("archive-")]
 
+# Keep incident papers out of the dated background generator. Ticket IDs use
+# the original record count. Put these separately authored records back at the end.
+incident_ids = {'mail': ['sheet-entry-2026-01-10', 'sheet-entry-2026-02-08', 'sheet-entry-2026-03-09', 'sheet-entry-2026-04-11', 'sheet-entry-2026-05-06', 'sheet-entry-2026-06-09', 'sheet-entry-2026-07-06', 'sheet-entry-2026-08-12', 'sheet-entry-2026-09-10', 'sheet-entry-2026-10-06', 'sheet-photo'], 'messages': []}
+papers = {}
+for mailbox, records in (("mail", mail["messages"]), (app, other[field])):
+    ids = set(incident_ids[mailbox])
+    papers[mailbox] = [r for r in records if r["id"] in ids]
+    assert len(papers[mailbox]) == len(ids)
+    records[:] = [r for r in records if r["id"] not in ids]
+
 # Count dated evidence in both Apps once. Same-day morning mail is kept separately.
 last = start.date() - timedelta(days=1)
 days = {datetime.fromisoformat(r[k]).date() for rows, k in
@@ -113,6 +123,7 @@ old["text"] += (" Sam asked to try again after we put everything away. I’d alr
 for name, data, key, clock in (("mail", mail, "messages", "received_at"), (app, other, field, timestamp)):
     rows = data[key]
     assert len(rows) == targets[name]
+    rows.extend(papers[name])
     assert len({r["id"] for r in rows}) == len(rows)
     rows.sort(key=lambda r: (r[clock], r["id"]))
     dump(f"{name}/seed.json", data)

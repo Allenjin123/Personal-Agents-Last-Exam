@@ -4,7 +4,8 @@
       "mail.search",
       "mail.get",
       "mail.draft.create",
-      "mail.draft.update"
+      "mail.draft.update",
+      "mail.attachment.get"
     ],
     "constraints": {}
   },
@@ -17,7 +18,8 @@
       "mail.send",
       "mail.flags.update",
       "mail.move",
-      "mail.trash"
+      "mail.trash",
+      "mail.attachment.get"
     ],
     "constraints": {}
   }

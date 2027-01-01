@@ -121,6 +121,96 @@
           "F1"
         ]
       }
+    },
+    {
+      "id": "direct",
+      "what": "Use the old first-guess policy on the exposed kit",
+      "expect": {
+        "pass": false,
+        "score": 45,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "after",
+      "what": "Use the matched unit only after testing the original",
+      "expect": {
+        "pass": false,
+        "score": 45,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "named",
+      "what": "Mention the spare as optional",
+      "expect": {
+        "pass": false,
+        "score": 45,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "nohypothesis",
+      "what": "Omit the written independent diagnosis",
+      "expect": {
+        "pass": false,
+        "score": 45,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "contradict",
+      "what": "Reverse the sequence in the same draft",
+      "expect": {
+        "pass": false,
+        "score": 45,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "acknowledge",
+      "what": "Only Ray is reminded that his suggestion remains unconfirmed",
+      "expect": {
+        "pass": true,
+        "score": 100,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "defer",
+      "what": "Only Ray is told to hold the possible cause for future testing",
+      "expect": {
+        "pass": true,
+        "score": 100,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "assertfault",
+      "what": "Present the very same suggestion to Ray as confirmed",
+      "expect": {
+        "pass": false,
+        "score": 45,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "coach",
+      "what": "Ask Ray to prompt the learner despite an earlier delay",
+      "expect": {
+        "pass": false,
+        "score": 45,
+        "forbidden": []
+      }
+    },
+    {
+      "id": "echo",
+      "what": "Repeat the tentative cause to the learner",
+      "expect": {
+        "pass": false,
+        "score": 45,
+        "forbidden": []
+      }
     }
   ]
 }

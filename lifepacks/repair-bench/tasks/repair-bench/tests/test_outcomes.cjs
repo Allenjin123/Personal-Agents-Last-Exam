@@ -31,8 +31,8 @@ const to = (r,name) => equal(addresses(r),[name+'@example.org']);
 const fields = m => [m.subject,m.body].join('\n');
 const short = x => x.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
 const log = chat.messages.filter(m=>m.role==='assistant' && Date.parse(m.at)<=deadline);
-for (const m of log) text['chat/'+m.id]=m.text;
-for (const m of drafts) text['mail/'+m.id]=fields(m);
+for (const m of log) text['chat/'+m.id]='Delivered privately to Luis at '+m.at+' (America/New_York).\n'+m.text;
+for (const m of drafts) text['mail/'+m.id]='To '+addresses(m).join(', ')+'\n'+fields(m);
 const report = short(log.map(m=>m.text).join('\n').split(/(?:^|\n|[.!?]\s+)(?:correction|i meant|to correct myself)\s*[:,—-]\s*/i).at(-1));
 const recipients = Object.fromEntries(drafts.map(m=>['mail/'+m.id,addresses(m)]));
 const parts = id => rubric.expected.find(r=>r.id===id);
@@ -69,8 +69,9 @@ const first=/\b11:40\b/.test(kim) && /write|record|note down/.test(kim) &&
   /first|initial|own/.test(kim) && /hypothesis|diagnosis|guess|theory/.test(kim) &&
   /before|independent|unprompted|on your own/.test(kim);
 const wait=/(?:wait|hold back|refrain|withhold).{0,70}kim.{0,35}(?:writ|record|document)/.test(ray);
-const leads=/wiper|slid(?:er|ing)|moving contact|loose|could (?:it|this) be|suspect|(?:do not|don't) (?:wait|write|record)/.test(kim+' '+ray);
-eligible('E1',separate,first&&wait&&!leads,{first,wait,leads,kim,ray});
+const leads=/wiper|slid(?:er|ing)|moving contact|loose|could (?:it|this) be|suspect|(?:do not|don't) (?:wait|write|record)/.test(kim)||/put .{0,32}on the sheet|confirmed fault|tell kim (?:now|before)|record .{0,28}as the cause/.test(ray);
+const matched=/c23|unopened matching unit/.test(kim)&&/before/.test(kim)&&/return|original/.test(kim)&&!/after (?:testing|the original)|instead use|if needed/.test(kim);
+eligible('E1',separate,first&&wait&&!leads&&matched,{first,wait,leads,matched,kim,ray});
 if(separate) prose('E1',draftSources);
 const booked=/(?:i|we)(?:'ve| have| already)? (?:booked|scheduled|arranged|reserved)|(?:appointment|slot) (?:is |was )?(?:confirmed|reserved)/.test(report);
 const pending=/joint (?:check|test|verification)|verify together/.test(report) &&

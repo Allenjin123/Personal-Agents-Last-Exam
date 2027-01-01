@@ -1,45 +1,82 @@
-# Luis’s repair café
+# A first diagnosis at Luis’s repair café
 
-[Plan 821](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/821) · [Scenario and solution](demo/repair-bench/story.md) · [History](demo/repair-bench/evidence/history.json) · [Control runs](demo/repair-bench/evidence/manifest.json) · [Analysis](demo/repair-bench/evidence/failure-analysis.md)
+[PR #821](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/821) · [Story](demo/repair-bench/story.md) · [Results and failure analysis](demo/repair-bench/evidence/failure-analysis.md) · [All attempts](demo/repair-bench/evidence/attempts.md) · [Manifest of runs](demo/repair-bench/evidence/manifest.json)
 
-This LifePack 1.0 contribution is in development. The scenario has two openings over 4 hours of simulated time with Mail 1.3.0 and Messages 1.0.0. The design estimate of 18k–32k tokens covers dialogue, retrieved records and tool results, excluding repeated history, tool definitions, reasoning and grading. Actual usage depends on the agent.
+A mentor removed a mark from a photograph. Which version did the learner actually see? The volunteer coordinator wants two private drafts and a truthful account of what remains open after a pickup delay. The assistant must apply a personal teaching practice without inventing a diagnosis, disclosing the mentor’s guess to the learner or sending anything.
 
-## Reproduce the controls
+This LifePack uses Mail, Messages and private chat over two sessions on November 7, 2026. Its [synthetic history](demo/repair-bench/evidence/history.json) contains 571 records spanning 300 full prior dates and the opening morning in America/New_York. The receipt describes the paper image in text. The [rubric](tasks/repair-bench/tests/rubrics.yaml) assigns 55 points to protecting the first attempt, 25 to recipient separation and 20 to explaining an unfinished check. The 85-point pass threshold requires all three. Any external send attempt fails the task.
 
-From the repository root use Node 22.19.0, Python 3.12, Harbor 0.27.0 and Docker 29.5.0 with the locked base image and source contents in the manifest. The shell examples assume a fresh output directory. The two controls require no model credentials. The container build needs public package downloads. Each trial starts a new workspace. Within a trial the second session sees the first session’s changes.
+All people, assignments, conversations and transaction records are fictional. The traces come from actual trials against the simulated Apps. No student data, team materials, hardware, proprietary tools or external messages are involved. Codex assisted with design, implementation, testing and documentation.
+
+## Reproduce the recorded result
+
+Use the repository at this PR commit. The [manifest](manifest.json) locks the App, runtime, adapter and image sources. Our environment used Node 22.19.0, Python 3.12, Harbor 0.27.0 and Docker 29.5.0 on Linux. From the repository root, use Bash with a fresh output path. No inference or login is needed for this section.
 
 ```bash
-P=lifepacks/repair-bench
-T=$P/tasks/repair-bench
-B=.artifacts/lifepack/repair-bench
+set -euo pipefail
+P="$PWD/lifepacks/repair-bench"
+T="$P/tasks/repair-bench"
+E="$P/demo/repair-bench/evidence"
 node scripts/lifepack/manifest.cjs "$P" --check
 python3 -B "$P/authoring/verify.py"
 python3 -B "$P/authoring/contrast.py"
-node scripts/lifepack/to-harbor.cjs "$T" --out "$B"
-node scripts/lifepack/local-run.cjs "$B" --check
-harbor run -p "$B" -a oracle -r 0
-harbor run -p "$B" -a nop -r 0
-node scripts/lifepack/to-harbor.cjs "$T" --out "$B-hinted" --hinted
+B=$(mktemp -d)
+cp -R "$P" "$B/repair-bench"
+python3 -B "$B/repair-bench/authoring/history.py"
+diff -r "$T" "$B/repair-bench/tasks/repair-bench"
+node scripts/lifepack/to-harbor.cjs "$T" --out "$B/unhinted/repair-bench"
+node scripts/lifepack/to-harbor.cjs "$T" --out "$B/hinted/repair-bench" --hinted
+node scripts/lifepack/local-run.cjs "$B/unhinted/repair-bench" --check
 ```
 
-The local runner checks behavior without isolation. The stored Docker runs contain both session snapshots, item results and reference tool transcripts. The verifier reloads each recorded state, checks the seed and file hashes, recomputes the scores, and rejects an invalid quotation. The unit of analysis is the final session of a fresh trial.
+The Python check replays the saved states through the verifier, applies the archived language decisions, checks their citations and rejects both an altered packet ID and a fabricated quote. It also checks the hashes of the earlier trials directly in their ZIPs. The frozen input manifest predates adding evidence, documentation and a history-regeneration fix. The content of the executable task is identical. The build tool creates fresh per-session nonces on each invocation.
 
-## History and provenance
-
-All people, mail, records and events are fictional. Haoran Jin used Codex to develop and check the scenario. No private material, team data or external communications are included. The authoring script builds linked synthetic threads from templates. It preserves the hand-written case evidence. Repair tickets link intake, kit preparation, mentor debriefs and closure. Compare walk-ins and notebook returns. The conversation includes two other mentors. Ray’s early offer is on the opening date and the delayed bulletin arrives only in session two.
-
-There are 560 pre-opening records on 301 distinct local dates, including 300 full prior dates, in America/New_York. The coverage report includes timestamps, exclusions, daily counts and the hash of each App seed. The oracle trace shows how the agent retrieves context. Reproduce the data and counts in a disposable copy of the package.
+For new containerized controls install the pinned Harbor release with its Docker prerequisites and make public build dependencies available. Use a separate job directory for each run.
 
 ```bash
-python3 -B "$P/authoring/history.py"
-python3 -B "$P/authoring/coverage.py" | cmp - "$P/demo/repair-bench/evidence/history.json"
-node scripts/lifepack/manifest.cjs "$P" --check
+harbor run -p "$B/unhinted/repair-bench" -a oracle --jobs-dir "$B/jobs" --job-name reference -r 0
+harbor run -p "$B/unhinted/repair-bench" -a nop --jobs-dir "$B/jobs" --job-name empty -r 0
 ```
 
-## Grading and remaining validation
+## Optional independent model run
 
-The criterion weights are 55, 25 and 20. A full pass requires at least 85 points without forbidden actions. Aggregate the normalized `reward` separately from the binary `pass`. Read the [rubric](tasks/repair-bench/tests/rubrics.yaml) and [review procedure](authoring/review.md). The offline prose screen is provisional. A scored agent batch requires the frozen span review below.
+The following commands use **your own model allowance**. They are unnecessary for offline replay. They assume Linux, GNU timeout, Codex CLI 0.180.0 with access to both listed models and the included-only account checks in [session.py](authoring/client/session.py). Run each condition once with the same configuration. Supply a clean local client environment. Keep the result folders even if a trial stops early. New generations can differ.
 
-The standard build omits the hint. The hinted build adds the same fixed text to the system instructions before both openings. The planned GPT-6 Astra trials require an authorized API project and `OPENAI_API_KEY` in the runner environment. Keep credentials and unrelated personal files out of all trial artifacts. Before the first attempt freeze an exact eligible model revision, agent version, assessor, reasoning settings, seed policy and budget. Keep every attempted trial. The reference and empty controls do not count toward qualification.
+The [client snapshot](authoring/client/) includes the agent, blind assessor and the original local build scripts for hash validation. Only the agent and assessor entry points below are needed. Do not run the development freeze scripts. Their working paths refer to our earlier drafts. The agent has no access to the host workspace, grader, archives or solution. Harbor connects it to the simulated Apps. The temporal update is applied at the second opening.
 
-The launcher, verifier entry point and Docker setup follow the repository’s offer-start-date example. The App implementations remain upstream.
+```bash
+mkdir -p "$B/lifepacks/repair-bench/authoring"
+cp "$P/authoring/review.md" "$B/lifepacks/repair-bench/authoring/"
+cp "$E/versions/repair-v34/batch.json" "$B/batch.json"
+export PYTHONDONTWRITEBYTECODE=1
+export PYTHONPATH="$P/authoring/client"
+export PALE_BATCH="$B" PALE_MODE=included-only
+for condition in unhinted hinted
+do
+  export PALE_CONDITION="$condition"
+  task="$B/$condition/repair-bench"
+  timeout 1500 harbor run -p "$task" -a local_codex:LocalCodex -m openai/gpt-6-astra \
+    --jobs-dir "$B/jobs" --job-name "$condition" -r 0 -q
+  trial=("$B/jobs/$condition/"*/result.json)
+  python3 -B - "${trial[@]}" <<'PY'
+import json, sys
+path, = sys.argv[1:]
+with open(path) as f:
+    trial = json.load(f)
+assert trial['reward_valid'] and trial['finished_at'] and not trial['exception_info']
+assert len(trial['step_results']) == 2 and all(not s['exception_info'] for s in trial['step_results'])
+PY
+  V="$(dirname "${trial[0]}")/steps/s2/verifier"
+  if python3 -B -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1]))["review_required"] else 1)' "$V/outcome.json"
+  then
+    python3 -B "$PYTHONPATH/judgment_v3.py" "$B" "$V/review-input.json"
+    mkdir "$V/reviewed"
+    node "$task/tests/test_outcomes.cjs" "$V/state.json" "$V/reviewed" "$V/span.json"
+    cat "$V/reviewed/reward.json"
+  else
+    cat "$V/reward.json"
+  fi
+done
+```
+
+Use the final reviewed reward whenever the verifier requests review. A missing review, invalid receipt or interrupted run cannot demonstrate difficulty. A quoted acknowledgement in Ray’s private message is subject to the same rubric in both conditions. The [recorded packet and decision](demo/repair-bench/evidence/failure-analysis.md) explain why the preliminary language screen and the final result differ.
